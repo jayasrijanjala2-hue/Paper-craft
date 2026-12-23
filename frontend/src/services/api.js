@@ -7,7 +7,7 @@ import axios from 'axios';
  * during local development. Set VITE_API_BASE_URL (for example in frontend/.env)
  * if the FastAPI backend is hosted at a different origin.
  */
-const apiBaseUrl = import.meta.env.VITE_API_BASE_URL || '';
+const apiBaseUrl = import.meta.env.AITE_API_BASE_URL || '';
 
 const apiClient = axios.create({
   baseURL: apiBaseUrl,
